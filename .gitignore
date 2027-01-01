@@ -1,0 +1,10 @@
+# local secrets and build artifacts
+*.keystore
+*.jks
+*.log
+*.tmp
+*.smali
+__pycache__/
+build/
+original/
+base.apk
